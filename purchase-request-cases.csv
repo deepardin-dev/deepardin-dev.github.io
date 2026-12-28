@@ -1,0 +1,6 @@
+Case ID,Amount,Cost centre,Expected route
+PR-001,2500,Operations,Standard Review
+PR-002,7500,Growth,Manager Approval
+PR-003,7500,,Manual Review
+PR-004,5000,Growth,Standard Review
+PR-005,7500,"   ",Manual Review

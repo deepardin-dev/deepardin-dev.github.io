@@ -5,6 +5,9 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="description" content="Deep Ardin’s portfolio in AI operations, workflow automation, and implementation.">
   <title>Deep Ardin | AI Operations Portfolio</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&amp;family=Instrument+Serif&amp;display=swap" rel="stylesheet">
   <link rel="stylesheet" href="styles.css">
 </head>
 <body>
@@ -12,9 +15,9 @@
   <header class="site-header wrap">
     <a class="wordmark" href="#main">Deep Ardin</a>
     <nav aria-label="Main navigation">
-      <a href="#work">Work</a>
       <a href="#projects">Projects</a>
-      <a href="https://github.com/deepardin-dev">GitHub</a>
+      <a href="#services">Services</a>
+      <a href="#work">Work</a>
     </nav>
   </header>
   <main id="main" class="wrap">
@@ -23,7 +26,7 @@
         <p class="eyebrow">AI operations &amp; implementation</p>
         <h1 id="hero-title">Workflows people<br class="wide-only"> can rely on.</h1>
         <p class="intro">I’m Deep Ardin, an operations leader who maps how work gets done, tests where AI can help, and makes sure people know when to step in.</p>
-        <a class="button" href="#work">Explore my work <span aria-hidden="true">↘</span></a>
+        <a class="button" href="#projects">Explore my projects <span aria-hidden="true">↘</span></a>
       </div>
       <figure class="process">
         <figcaption>How I approach a workflow</figcaption>
@@ -33,6 +36,58 @@
           <li><strong>Plan the handoff</strong><span>Make it clear when a person takes over.</span></li>
         </ol>
       </figure>
+    </section>
+
+    <section id="projects" class="section projects" aria-labelledby="projects-title">
+      <div class="section-heading">
+        <h2 id="projects-title">Automation projects</h2>
+        <a class="project-link" href="https://github.com/deepardin-dev">GitHub <span aria-hidden="true">↗</span></a>
+      </div>
+      <div class="project-grid">
+        <article class="project-card" aria-labelledby="purchase-title">
+          <div class="project-copy">
+            <p class="eyebrow">Make · Google Sheets</p>
+            <h3 id="purchase-title">Purchase Request Routing</h3>
+            <p>Routes incoming requests by spend and cost centre. Sends incomplete requests to a person and records each routing decision with its reason.</p>
+            <p class="project-status">Synthetic demo. Routing logic reviewed from the blueprint. Execution unverified.</p>
+            <div class="project-actions">
+              <a class="file-link primary" href="purchase-request-routing.blueprint.json" download>Download blueprint <span aria-hidden="true">↓</span></a>
+              <a class="file-link" href="purchase-request-cases.csv" download>Sample cases <span aria-hidden="true">↓</span></a>
+            </div>
+          </div>
+          <figure class="workflow">
+            <figcaption>From intake to review</figcaption>
+            <div class="flow-intake">Request in Google Sheets</div>
+            <div class="flow-connector" aria-hidden="true"></div>
+            <div class="flow-router">Check cost centre and amount</div>
+            <div class="flow-connector" aria-hidden="true"></div>
+            <ul class="flow-routes">
+              <li><strong>Manual review</strong><span>Blank cost centre</span></li>
+              <li><strong>Standard review</strong><span>Cost centre present · ≤ ₹5,000</span></li>
+              <li><strong>Manager approval</strong><span>Cost centre present · &gt; ₹5,000</span></li>
+            </ul>
+          </figure>
+          <details class="project-notes">
+            <summary>Build notes</summary>
+            <p>The workflow trims the cost centre before applying the threshold, so a space-only value also goes to manual review. Every branch writes the case ID, route and reason to a separate results tab. A repeat run would append another row for the same case.</p>
+            <p>The blueprint download is scrubbed of account details. To adapt it, import it into Make, reconnect the Sheets modules to your own workbook, and use <strong>Sheet1</strong> for the sample cases. Create a <strong>Make routing results</strong> tab with <strong>Case ID</strong>, <strong>Make Route</strong> and <strong>Reason</strong> columns.</p>
+          </details>
+        </article>
+      </div>
+    </section>
+
+    <section id="services" class="section" aria-labelledby="services-title">
+      <div class="service-panel">
+        <div>
+          <h2 id="services-title">Workflow automation services</h2>
+          <p>For teams handling recurring intake, approvals, or manual handoffs.</p>
+        </div>
+        <div>
+          <h3>Intake and approval routing</h3>
+          <p>I map your approval rules, build the workflow in Make, and document how your team handles exceptions. Deliverables can include a workflow export, sample cases, and a handoff guide.</p>
+          <a class="project-link" href="https://www.linkedin.com/in/deep-ardin-13b31854/">Discuss a workflow <span aria-hidden="true">↗</span></a>
+        </div>
+      </div>
     </section>
 
     <section id="work" class="section" aria-labelledby="work-title">
@@ -56,11 +111,6 @@
       </div>
     </section>
 
-    <section id="projects" class="section projects" aria-labelledby="projects-title">
-      <h2 id="projects-title">GitHub projects</h2>
-      <p>I’m preparing my first public workflow demo. It will include synthetic data, example test cases, and a walkthrough you can run yourself.</p>
-      <a class="project-link" href="https://github.com/deepardin-dev">View my GitHub profile <span aria-hidden="true">↗</span></a>
-    </section>
   </main>
   <footer class="wrap footer">
     <span>Deep Ardin <span aria-hidden="true">/</span> Visakhapatnam, India</span>
