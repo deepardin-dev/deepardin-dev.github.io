@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 520" role="img" aria-labelledby="title desc">
+  <title id="title">Local moderation evaluation architecture</title>
+  <desc id="desc">The local web app sets up and reviews runs. The batch runner calls a model through a promptfoo adapter. Results and human labels go into the local evidence store. Scoring compares model outcomes with those labels.</desc>
+  <defs>
+    <marker id="arrow" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse">
+      <path d="M0 0L8 4 0 8Z" fill="#ffb89e"/>
+    </marker>
+  </defs>
+  <rect width="960" height="520" rx="24" fill="#13151e"/>
+  <g fill="none" stroke="#ffb89e" stroke-width="3" marker-end="url(#arrow)">
+    <path d="M300 104H524"/>
+    <path d="M300 312H524"/>
+    <path d="M724 154V252"/>
+    <path d="M724 363V426"/>
+  </g>
+  <g stroke="#4a5062" stroke-width="2" fill="#222534">
+    <rect x="32" y="48" width="268" height="106" rx="12"/>
+    <rect x="526" y="48" width="396" height="106" rx="12"/>
+    <rect x="32" y="254" width="268" height="109" rx="12"/>
+    <rect x="526" y="254" width="396" height="109" rx="12"/>
+    <rect x="526" y="428" width="396" height="64" rx="12"/>
+  </g>
+  <g font-family="Segoe UI, sans-serif" font-size="26" font-weight="700" fill="#f7f5f3">
+    <text x="53" y="91">Local web app</text>
+    <text x="549" y="91">Batch runner</text>
+    <text x="53" y="299">Review &amp; label</text>
+    <text x="549" y="299">Local evidence store</text>
+    <text x="549" y="469">Score &amp; compare</text>
+  </g>
+  <g font-family="Segoe UI, sans-serif" font-size="20" fill="#c7cada">
+    <text x="53" y="121">Node.js · Express server</text>
+    <text x="549" y="121">promptfoo · model adapter</text>
+    <text x="53" y="329">Human decisions and notes</text>
+    <text x="549" y="329">Run records and reviewer labels</text>
+    <text x="338" y="88" fill="#ffb89e">Configure run</text>
+    <text x="348" y="296" fill="#ffb89e">Save labels</text>
+    <text x="741" y="211" fill="#ffb89e">Record outputs</text>
+    <text x="741" y="404" fill="#ffb89e">Read evidence</text>
+  </g>
+</svg>
